@@ -1,0 +1,75 @@
+==================================================
+      RETAIL SALES DATABASE SQL ANALYSIS REPORT   
+==================================================
+
+=== 1. High-Level KPI Summary ===
+ Total_Revenue  Total_Transactions  Total_Units_Sold  Average_Order_Value
+    3212059.73                5000             15115               642.41
+
+
+=== 2. Monthly Revenue Trend & MoM Growth Rate ===
+  Month   Revenue  Transactions  Previous_Month_Revenue  MoM_Growth_Percent
+2025-01 289588.46           424                     NaN                 NaN
+2025-02 272822.70           391               289588.46               -5.79
+2025-03 270226.69           417               272822.70               -0.95
+2025-04 300429.71           401               270226.69               11.18
+2025-05 244891.96           421               300429.71              -18.49
+2025-06 262824.15           391               244891.96                7.32
+2025-07 250109.57           446               262824.15               -4.84
+2025-08 293550.11           440               250109.57               17.37
+2025-09 236993.02           403               293550.11              -19.27
+2025-10 265692.39           436               236993.02               12.11
+2025-11 253458.48           380               265692.39               -4.60
+2025-12 271472.49           450               253458.48                7.11
+
+
+=== 3. Regional Sales Performance & Revenue Share ===
+Region  Total_Transactions  Total_Revenue  Revenue_Share_Percent  Avg_Transaction_Value
+ South                1275      870436.98                  27.10                 682.70
+  West                1279      806388.52                  25.11                 630.48
+ North                1229      774287.95                  24.11                 630.01
+  East                1217      760946.28                  23.69                 625.26
+
+
+=== 4. Product Category Performance ===
+Product_Category  Units_Sold  Total_Revenue  Avg_Price_Per_Unit
+     Electronics        2546     1575853.53              616.69
+  Home & Kitchen        2349      617247.51              261.72
+          Sports        2427      373518.99              153.80
+          Beauty        2491      253052.39              101.35
+        Clothing        2437      204612.65               84.17
+           Books        2442      106513.65               43.67
+           Other         423       81261.01              192.41
+
+
+=== 5. Customer Demographic Analysis (Age & Gender) ===
+Age_Group     Gender  Order_Count  Total_Revenue  Avg_Order_Value
+    18-25 Non-binary          229      143165.37           625.18
+    18-25     Female          181      129331.56           714.54
+    18-25       Male          228      127102.16           557.47
+    18-25    Unknown           28       11459.43           409.27
+    26-35     Female          281      186263.72           662.86
+    26-35       Male          271      170206.04           628.07
+    26-35 Non-binary          255      169426.47           664.42
+    26-35    Unknown           32       27130.58           847.83
+    36-50     Female          491      321930.87           655.66
+    36-50 Non-binary          457      310267.79           678.92
+    36-50       Male          469      307916.31           656.54
+    36-50    Unknown           59       49234.37           834.48
+    51-65 Non-binary          391      258764.70           661.80
+    51-65     Female          393      236062.64           600.67
+    51-65       Male          378      232012.66           613.79
+    51-65    Unknown           49       31127.30           635.25
+      66+     Female          266      167020.61           627.90
+      66+       Male          248      163987.36           661.24
+      66+ Non-binary          262      143483.63           547.65
+      66+    Unknown           32       26166.16           817.69
+
+
+=== 6. Payment Method Preferences ===
+Payment_Method  Transaction_Count  Total_Revenue  Transaction_Share_Percent
+    Debit Card               1249      835691.60                      24.98
+          Cash               1279      828428.20                      25.58
+   Credit Card               1271      824693.78                      25.42
+           UPI               1201      723246.15                      24.02
+
